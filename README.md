@@ -1,5 +1,13 @@
 # No Time (To Die): Predicting Time of Death from Gene Expression
 
+**Abstract.** Circadian gene expression (20K+ genes, 146 subjects) predicts
+postmortem time of death within 1-hour error using an AutoEncoder-CNN,
+published at BIOINFORMATICS 2026 (BIOSTEC). A leakage-free re-evaluation,
+separate from the paper, revises the published numbers downward where the
+original protocol allowed information leakage. Both sets of numbers are
+reported; cite the re-evaluation for current estimates.
+
+
 [![CI](https://github.com/oleeveeuh/gr-WPI-UMASS-TOD-Prediction/actions/workflows/ci.yml/badge.svg)](https://github.com/oleeveeuh/gr-WPI-UMASS-TOD-Prediction/actions/workflows/ci.yml)
 
 **Published:** *Using Machine Learning Approaches for Predicting Time of Death of Human Postmortem Samples Based on Transcriptomic Data*, BIOINFORMATICS 2026 (BIOSTEC Vol. 2), pages 704–715 · [DOI 10.5220/0014636000004070](https://doi.org/10.5220/0014636000004070) · [Publisher page](https://www.scitepress.org/Papers/2026/146360/) · [PDF in this repo](results/publication/BIOINFORMATICS_2026_398_CR.pdf)

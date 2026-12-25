@@ -7,6 +7,22 @@ separate from the paper, revises the published numbers downward where the
 original protocol allowed information leakage. Both sets of numbers are
 reported; cite the re-evaluation for current estimates.
 
+## Contents
+
+- [Why this project exists](#why-this-project-exists)
+- [Dataset](#dataset)
+- [Published pipeline (as in the paper)](#published-pipeline-as-in-the-paper)
+- [Results **as reported in the paper**](#results-as-reported-in-the-paper)
+- [⚠️ Validation caveats -- read before quoting the numbers](#validation-caveats----read-before-quoting-the-numbers)
+- [Leakage-free re-analysis (new, 2026 -- not from the paper)](#leakage-free-re-analysis-new-2026----not-from-the-paper)
+- [Setup & usage](#setup-usage)
+- [Repository structure](#repository-structure)
+- [Data access & ethics](#data-access-ethics)
+- [Future work](#future-work)
+- [Team](#team)
+- [License](#license)
+- [Citation](#citation)
+
 
 [![CI](https://github.com/oleeveeuh/gr-WPI-UMASS-TOD-Prediction/actions/workflows/ci.yml/badge.svg)](https://github.com/oleeveeuh/gr-WPI-UMASS-TOD-Prediction/actions/workflows/ci.yml)
 
